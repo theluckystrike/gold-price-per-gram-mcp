@@ -3,12 +3,12 @@
   "name": "io.github.theluckystrike/gold-price-per-gram-mcp",
   "title": "Gold Price Per Gram MCP",
   "description": "Live gold price per gram by karat and currency, metal prices, jewelry melt value, unit conversion.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/gold-price-per-gram-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://goldgramprice.com",
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/gold-price-per-gram-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
